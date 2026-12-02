@@ -62,3 +62,4 @@ proporción:
 
 
 <img width="2353" height="1375" alt="Captura desde 2026-10-24 22-54-40" src="https://github.com/user-attachments/assets/a89983c7-4cd5-41f9-9692-d58be1c0371e" />
+# aventura-estrellas

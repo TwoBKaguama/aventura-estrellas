@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aventura de Estrellas — Vista Previa de Página itch.io</title>
+  <link rel="stylesheet" href="tema_itchio.css">
+  <style>
+    * { box-sizing: border-box; }
+    body.game_theme {
+      margin: 0;
+      padding: 0 16px;
+      color: #f4f7ff;
+      background-color: #0b1229;
+      background-image: url('background_itchio.jpg');
+      line-height: 1.55;
+    }
+    .inner_column {
+      max-width: 960px;
+      margin: 24px auto 40px;
+    }
+    .columns {
+      display: grid;
+      grid-template-columns: 1fr 270px;
+      gap: 24px;
+      padding: 24px 28px 32px;
+    }
+    @media (max-width: 820px) {
+      .columns { grid-template-columns: 1fr; }
+    }
+    .text-center { text-align: center; }
+    .video_embed {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 2px solid #ffcc3b;
+      margin: 14px 0;
+      background: #060a18;
+    }
+    .video_embed iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .sidebar_card {
+      background: rgba(16, 26, 58, 0.85);
+      border: 2px solid rgba(255, 241, 198, 0.25);
+      border-radius: 16px;
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+    .sidebar_card h4 {
+      margin: 0 0 10px;
+      color: #ffcc3b;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+    .button {
+      display: inline-block;
+      padding: 10px 18px;
+      text-decoration: none;
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+    .upload {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .upload small { color: #b4c6e8; display: block; }
+    hr {
+      border: 0;
+      height: 1px;
+      background: rgba(255, 241, 198, 0.18);
+      margin: 24px 0;
+    }
+    .floating_badge {
+      display: inline-block;
+      background: rgba(255, 204, 59, 0.16);
+      border: 1px solid #ffcc3b;
+      color: #ffee8c;
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.85rem;
+      margin: 3px 4px 3px 0;
+      animation: aeFloat 3.2s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="game_theme view_game_page">
+  <div class="inner_column">
+    <div class="header">
+      <img src="banner_960x320.gif" alt="Banner animado de Aventura de Estrellas">
+    </div>
+
+    <div class="columns">
+      <main class="formatted_description">
+        <div class="custom-hero-quote">
+          <p style="margin:0 0 6px;font-size:1.18rem;"><strong>¿Cuántas estrellas puedes recoger antes de que el océano te alcance?</strong></p>
+          <p style="margin:0;color:#cfe0ff;">Corre sobre islas flotantes en 3D, descubre la gema secreta de cada nivel, vence a la marea en el modo Contrarreloj y domina la tabla de récords.</p>
+        </div>
+
+        <p class="text-center">
+          <img src="anim_estrella_gema.gif" alt="Coleccionables animados del juego">
+        </p>
+
+        <h2>🎬 Gameplay Oficial</h2>
+        <div class="video_embed">
+          <iframe src="https://www.youtube.com/embed/ESM2ZfDS6Ic" title="Aventura de Estrellas — Gameplay" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <p class="text-center">
+          <a href="https://youtu.be/ESM2ZfDS6Ic" target="_blank" rel="noopener">
+            <img src="anim_play_gameplay.gif" alt="Ver Gameplay en YouTube">
+          </a>
+        </p>
+
+        <hr>
+
+        <h2>🏝️ Dos Modos de Juego</h2>
+        <p class="text-center">
+          <img src="anim_modos.gif" alt="Modo Aventura vs Contrarreloj animados">
+        </p>
+
+        <div class="custom-grid">
+          <div class="custom-card custom-card-adventure">
+            <h3>⭐ Aventura (Niveles 1–3)</h3>
+            <p><em>Prado Verde • Cañón Azul • Torre Roja</em></p>
+            <ul>
+              <li><strong>3 a 5 vidas</strong> con corazones coleccionables y checkpoints.</li>
+              <li><strong>1 Gema secreta</strong> oculta por nivel en rutas secundarias.</li>
+              <li><strong>Super salto (12 s)</strong> y resortes para alcanzar plataformas altas.</li>
+            </ul>
+          </div>
+          <div class="custom-card custom-card-trial">
+            <h3>⏱️ Contrarreloj (Niveles 4–5)</h3>
+            <p><em>Marea Alta • Tormenta</em></p>
+            <ul>
+              <li>Cuenta atrás <strong>3, 2, 1, ¡YA!</strong> mientras la marea sube en tiempo real.</li>
+              <li><strong>Aros verdes (+3 s)</strong> suman tiempo; cada caída resta <strong>3 s</strong>.</li>
+              <li><strong>Turbo</strong>, bloques rojos rompibles, lluvia y relámpagos.</li>
+            </ul>
+          </div>
+        </div>
+
+        <hr>
+
+        <h2>🏆 Leaderboard SQLite y Métricas</h2>
+        <p class="text-center">
+          <img src="anim_leaderboard.gif" alt="Podio y métricas animadas">
+        </p>
+        <div class="custom-card custom-card-gold">
+          <ul>
+            <li><strong>Podio visual #1 / #2 / #3</strong> con medallas de <strong>Oro, Plata y Bronce</strong>.</li>
+            <li><strong>4 tarjetas KPI</strong>: Récord, Promedio vs Par, Tasa de éxito (%) y Dominio.</li>
+            <li><strong>Delta vs #1</strong>, margen <strong>Vs Par</strong>, insignia <strong>LIMPIO</strong> (0 caídas) y marca <strong>PB</strong>.</li>
+          </ul>
+        </div>
+
+        <hr>
+
+        <h2>🎮 Controles</h2>
+        <table>
+          <thead>
+            <tr><th>Acción</th><th>PC / Web</th><th>Android (Táctil)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Moverse</strong></td><td><code>W A S D</code> / Flechas</td><td>Joystick virtual</td></tr>
+            <tr><td><strong>Saltar</strong></td><td><code>Espacio</code></td><td>Botón <strong>SALTAR</strong></td></tr>
+            <tr><td><strong>Cámara</strong></td><td>Ratón</td><td>Arrastrar pantalla</td></tr>
+            <tr><td><strong>Reiniciar</strong></td><td><code>R</code></td><td>Botón <strong>R</strong></td></tr>
+            <tr><td><strong>Pausa</strong></td><td><code>P</code> / <code>Esc</code></td><td>Botón <strong>II Pausa</strong></td></tr>
+          </tbody>
+        </table>
+
+        <hr>
+
+        <h2>⬇️ Descargas</h2>
+        <div class="upload_list_widget">
+          <div class="upload">
+            <div><strong>AventuraDeEstrellas-Web.zip</strong><small>HTML5 • Jugar en navegador</small></div>
+            <a class="button" href="#">Jugar en Web</a>
+          </div>
+          <div class="upload">
+            <div><strong>AventuraDeEstrellas-Windows11.zip</strong><small>Windows 11 (x64) • 175 MB</small></div>
+            <a class="button" href="#">Descargar</a>
+          </div>
+          <div class="upload">
+            <div><strong>AventuraDeEstrellas.apk</strong><small>Android (arm64 + x86_64) • 118 MB</small></div>
+            <a class="button" href="#">Descargar APK</a>
+          </div>
+        </div>
+      </main>
+
+      <aside>
+        <div class="sidebar_card screenshot_list">
+          <h4>Portada Oficial</h4>
+          <img src="cover_630x500.png" alt="Cover 630x500" style="width:100%;">
+        </div>
+        <div class="sidebar_card">
+          <h4>Gameplay</h4>
+          <p style="margin:0 0 12px;font-size:0.9rem;color:#cfe0ff;">Mira los 2 modos, saltos turbo y el leaderboard en acción.</p>
+          <a class="button" style="width:100%;text-align:center;" href="https://youtu.be/ESM2ZfDS6Ic" target="_blank" rel="noopener">▶ Ver en YouTube</a>
+        </div>
+        <div class="sidebar_card">
+          <h4>Etiquetas</h4>
+          <span class="floating_badge">3D Platformer</span>
+          <span class="floating_badge">Speedrun</span>
+          <span class="floating_badge">Arcade</span>
+          <span class="floating_badge">Godot 4</span>
+          <span class="floating_badge">Contrarreloj</span>
+          <span class="floating_badge">Android</span>
+        </div>
+        <div class="sidebar_card">
+          <h4>Detalles</h4>
+          <p style="margin:0;font-size:0.88rem;color:#cfe0ff;">
+            <strong>Motor:</strong> Godot 4.7.2<br>
+            <strong>Base de datos:</strong> SQLite<br>
+            <strong>Idioma:</strong> Español<br>
+            <strong>Precio:</strong> Gratis + Donaciones
+          </p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</body>
+</html>
